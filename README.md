@@ -18,4 +18,10 @@ client or import individual skill directories using your client's skill setup.
 | [Audit configuration examples](plugins/felix-ai-skills/skills/sample-config-coverage-audit/SKILL.md) | Compare example settings with the supported configuration interface. |
 
 The skills use the tools and authorisations available in the active environment.
-This draft is awaiting [release review](REVIEW.md).
+
+The [GitLab project](https://git.jacobi-bs.de/ai/skills) is the source of truth.
+[GitHub](https://github.com/FelixJacobi/felix-ai-skills) mirrors the repository.
+
+## License
+
+[MIT](LICENSE)

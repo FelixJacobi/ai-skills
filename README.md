@@ -25,3 +25,14 @@ The [GitLab project](https://git.jacobi-bs.de/ai/skills) is the source of truth.
 ## License
 
 [MIT](LICENSE)
+
+## Install from a local checkout
+
+Run these commands from the repository root for the clients you use, then
+start a new session to load the skills.
+
+| Client | Commands |
+| --- | --- |
+| Codex | `codex plugin marketplace add "$PWD"` and `codex plugin add felix-ai-skills@felix-ai-skills` |
+| Claude Code | `claude plugin marketplace add "$PWD"` and `claude plugin install felix-ai-skills@felix-ai-skills --scope user` |
+| Antigravity CLI | `agy plugin install "$PWD/plugins/felix-ai-skills"` |

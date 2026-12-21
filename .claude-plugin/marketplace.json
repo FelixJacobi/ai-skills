@@ -1,0 +1,13 @@
+{
+  "name": "felix-ai-skills",
+  "owner": {
+    "name": "Felix Jacobi"
+  },
+  "description": "Portable agent skills for code review, development workflows, and knowledge maintenance.",
+  "plugins": [
+    {
+      "name": "felix-ai-skills",
+      "source": "./plugins/felix-ai-skills"
+    }
+  ]
+}

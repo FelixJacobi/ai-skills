@@ -20,7 +20,7 @@ client or import individual skill directories using your client's skill setup.
 The skills use the tools and authorisations available in the active environment.
 
 The [GitLab project](https://git.jacobi-bs.de/ai/skills) is the source of truth.
-[GitHub](https://github.com/FelixJacobi/felix-ai-skills) mirrors the repository.
+[GitHub](https://github.com/FelixJacobi/ai-skills) mirrors the repository.
 
 ## License
 

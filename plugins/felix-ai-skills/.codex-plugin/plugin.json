@@ -1,0 +1,8 @@
+{
+  "name": "felix-ai-skills",
+  "description": "Portable agent skills for code review, development workflows, and knowledge maintenance.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Felix Jacobi"
+  }
+}

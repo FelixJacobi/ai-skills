@@ -1,0 +1,20 @@
+{
+  "name": "felix-ai-skills",
+  "interface": {
+    "displayName": "Felix AI Skills"
+  },
+  "plugins": [
+    {
+      "name": "felix-ai-skills",
+      "source": {
+        "source": "local",
+        "path": "./plugins/felix-ai-skills"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

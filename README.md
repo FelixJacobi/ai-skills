@@ -13,6 +13,7 @@ client or import individual skill directories using your client's skill setup.
 | [Resolve GitLab discussions](plugins/felix-ai-skills/skills/gitlab-resolve-addressed-comments/SKILL.md) | Verify fixes on the current branch before resolving discussions. |
 | [Sign Git commits](plugins/felix-ai-skills/skills/git-commit-signing/SKILL.md) | Preserve the configured signing, identity, and hooks. |
 | [Connect over SSH](plugins/felix-ai-skills/skills/ssh-conventions/SKILL.md) | Work with existing SSH aliases, identities, and authentication. |
+| [Continue a Codex profile thread](plugins/felix-ai-skills/skills/codex-profile-threads/SKILL.md) | Find the owning profile and use its running app server. |
 | [Capture knowledge](plugins/felix-ai-skills/skills/knowledge-capture/SKILL.md) | Turn verified lessons into maintainable instructions. |
 | [Search knowledge](plugins/felix-ai-skills/skills/knowledge-search/SKILL.md) | Find relevant notes within the authorised scope and verify them. |
 | [Audit configuration examples](plugins/felix-ai-skills/skills/sample-config-coverage-audit/SKILL.md) | Compare example settings with the supported configuration interface. |
